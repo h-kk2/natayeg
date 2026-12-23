@@ -71,11 +71,6 @@ input:focus{border-color:#f2a70c;background:#fff}
 
   <div id="result" class="card hide"></div>
 
-  <details class="demo">
-    <summary>أرقام تجريبية للتجربة</summary>
-    <div id="demoList"></div>
-  </details>
-  <p class="foot">نسخة تجريبية للعرض</p>
 </div>
 
 <script>
@@ -133,8 +128,6 @@ function reset(){
   document.getElementById("err").style.display="none";
   document.getElementById("seat").focus();
 }
-document.getElementById("demoList").innerHTML = STUDENTS.map(s =>
-  `<div>${s.name} — ${s.stage} — رقم الجلوس ${s.seat} — ${s.score} من ٢٠</div>`).join("");
 document.getElementById("seat").addEventListener("keydown", e => { if(e.key==="Enter") show(); });
 const q = new URLSearchParams(location.search).get("seat");
 if(q){ document.getElementById("seat").value=q; show(); }
